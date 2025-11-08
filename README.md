@@ -1,0 +1,2 @@
+# simple-web-game
+A fun simple web game built with HTML, CSS, and JavaScript
